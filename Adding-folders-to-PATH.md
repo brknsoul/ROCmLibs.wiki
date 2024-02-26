@@ -8,11 +8,14 @@ _(Important Note: Be sure to hold [Ctrl] and [Shift] while hitting [Enter]. This
 The Environment Variables dialog will pop open.  
 
 In the bottom set of variables, find PATH, and click the bottom Edit button.
-![image](https://github.com/brknsoul/ROCmLibs/assets/1969381/a045517b-30b1-4c29-bb35-118fcf567af1)
+
+![00000-20240227094104--](https://github.com/brknsoul/ROCmLibs/assets/1969381/d7cbe16a-54b1-44e9-8b85-f453b4fa6f5e)
 
 
 In the new dialog box that opens, click "New" and type or paste the required path, hit [Enter], then click OK, and OK again in the previous box.
 
-![image](https://github.com/brknsoul/ROCmLibs/assets/1969381/3203e69c-6d4b-45d4-9226-dabf929f0101)
+![00001-20240227094226--](https://github.com/brknsoul/ROCmLibs/assets/1969381/8f634527-cd03-4311-9a40-49f02e467651)
 
 You're all done!
+
+Be sure to close any open Command or Terminal windows and re-open them to have the new Path take effect.
