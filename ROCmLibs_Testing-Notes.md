@@ -1,1 +1,3 @@
-[Fahim](https://discord.com/channels/1101998836328697867/1207548125841989702/1212877036335538217) reports gfx803 outputting nonsense.
+[Fahim](https://discord.com/channels/1101998836328697867/1207548125841989702/1212877036335538217) reports gfx803 doesn't work.  
+
+[ENDzZ](https://discord.com/channels/1101998836328697867/1207548125841989702/1213027518630858752) reports gfx906 doesn't work.
