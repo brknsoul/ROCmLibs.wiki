@@ -1,12 +1,7 @@
 ## Instructions for adding items to the PATH Environment Variable
 
 #### Opening the Environment Variables dialog
-To quickly open the Environment Variables dialog; 
-- Hold Win + R to open the Run dialog
-- Paste `rundll32 sysdm.cpl,EditEnvironmentVariables` in there and hit [Ctrl]+[Shift]+[Enter]  
-_(Important Note: Be sure to hold [Ctrl] and [Shift] while hitting [Enter]. This will open Environment Variables in Admin Mode, so we can edit System Variables.)_
-
-_Alternate method: Click the Start button, type "env", click "Edit the system environment variables", then click the "Environment Variables" button at the bottom._
+Click the Start button, type "env", click "Edit the system environment variables", then click the "Environment Variables" button at the bottom.  
 
 <br>
 
