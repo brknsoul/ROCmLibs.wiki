@@ -34,3 +34,4 @@ pip install insightface
 pip install albumentations==1.4.3
 pip install pydantic==1.10.15
 ```
+Close command prompt and run webui-user.bat again.
