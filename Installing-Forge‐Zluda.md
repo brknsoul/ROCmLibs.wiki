@@ -17,6 +17,6 @@ If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed,
 7. Navigate to the `stable-diffusion-webui-amdgpu-forge` folder
 8. Edit `webui-user.bat` with notepad.
 9. Change `set COMMANDLINE_ARGS=` to;  
-`set COMMANDLINE_ARGS=--zluda --skip-torch-cuda-test --theme dark`  
+`set COMMANDLINE_ARGS=--zluda --theme dark`  
 9. Save and exit.
 10. Run `wewbui-user.bat`
