@@ -14,10 +14,11 @@ If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed,
 3. Open command prompt/terminal where you want to install  
 4. Run `git clone https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge`  
   
-5. Edit `webui-user.bat` with notepad.  
-6. Change `set COMMANDLINE_ARGS=` to;  
+5. Navigate to the `stable-diffusion-webui-amdgpu-forge` folder
+6. Edit `webui-user.bat` with notepad.  
+7. Change `set COMMANDLINE_ARGS=` to;  
 `set COMMANDLINE_ARGS=--zluda --skip-torch-cuda-test --theme dark`  
   
-7. Save and exit.  
+8. Save and exit.  
   
-8. Run `wewbui-user.bat`  
+9. Run `wewbui-user.bat`  
