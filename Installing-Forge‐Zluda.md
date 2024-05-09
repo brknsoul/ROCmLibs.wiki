@@ -20,3 +20,17 @@ https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge
 `set COMMANDLINE_ARGS=--zluda --theme dark`  
 9. Save and exit.
 10. Run `webui-user.bat`
+
+## Troubleshooting
+
+#### ImportError: cannot import name 'Undefined' from 'pydantic.fields' (.\venv\lib\site-packages\pydantic\fields.py)
+
+Open command prompt in `stable-diffusion-webui-amdgpu-forge` folder
+
+run these command one after the other;
+```
+venv\Scripts\activate
+pip install insightface
+pip install albumentations==1.4.3
+pip install pydantic==1.10.15
+```
