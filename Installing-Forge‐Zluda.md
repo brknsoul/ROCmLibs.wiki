@@ -1,3 +1,6 @@
+### Note
+This guide assumes you have [git and python](https://github.com/vladmandic/automatic/wiki/Installation#install-python-and-git) installed, and are comfortable using the command prompt, navigating Windows Explorer, renaming files and folders, and working with zip files.
+
 ## Installing lshqqytiger's AMD GPU Forge fork  
 
 https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge  
