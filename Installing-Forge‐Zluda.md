@@ -30,10 +30,10 @@ https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge
 
 #### ImportError: cannot import name 'Undefined' from 'pydantic.fields' (.\venv\lib\site-packages\pydantic\fields.py)
 
-This error is caused by insightface installing modules that are "too new".
-We'll counter this by manually installing insightface, and then specific versions of these modules.
+This error is caused by insightface installing modules that are "too new".  
+We'll counter this by manually installing insightface, and then specific versions of these modules.  
 
-Open command prompt in `stable-diffusion-webui-amdgpu-forge` folder
+Open command prompt in `stable-diffusion-webui-amdgpu-forge` folder.
 
 Run these command one after the other;
 ```
