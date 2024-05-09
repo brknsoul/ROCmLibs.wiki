@@ -4,7 +4,7 @@ https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge
   
 <Super Terse Mode>  
   
-1. Install HIP SDK 5.7 from https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
+1. Install HIP SDK 5.7.1 from https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
 2. Go to https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html and find your GPU model.  
   - If your GPU model has a ✅ in both columns then skip to step 5.  
   - If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed, follow the instructions below;  
