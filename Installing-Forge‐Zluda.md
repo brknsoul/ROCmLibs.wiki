@@ -1,5 +1,7 @@
 ### Note
-This guide assumes you have [git and python](https://github.com/vladmandic/automatic/wiki/Installation#install-python-and-git) installed, and are comfortable using the command prompt, navigating Windows Explorer, renaming files and folders, and working with zip files.
+This guide assumes you have [git and python](https://github.com/vladmandic/automatic/wiki/Installation#install-python-and-git) installed, and are comfortable using the command prompt, navigating Windows Explorer, renaming files and folders, and working with 7-zip files.
+
+_(Note: You may have to install [7-Zip](https://www.7-zip.org/) to unzip the .7z files.)_  
 
 ## Installing lshqqytiger's AMD GPU Forge fork  
 
