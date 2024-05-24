@@ -7,8 +7,6 @@ _(Note: You may have to install [7-Zip](https://www.7-zip.org/) to unzip the .7z
 
 https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge  
   
-<Super Terse Mode>  
-  
 1. Install HIP SDK 5.7.1 from https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html
 2. Go to https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html and find your GPU model.  
   - If your GPU model has a ✅ in both columns then skip to step 5.  
@@ -25,6 +23,9 @@ https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge
 `set COMMANDLINE_ARGS=--zluda --theme dark`  
 9. Save and exit.
 10. Run `webui-user.bat`
+
+### Note
+The very first generation will take a while, and it will seem that Forge isn't doing anything. Zluda is creating a one-time database, which can take a few minutes. Be patient and your generation will eventually start. This only happens once and subsequent generations will be much quicker.
 
 ## Troubleshooting
 
