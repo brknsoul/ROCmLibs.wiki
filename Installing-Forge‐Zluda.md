@@ -25,7 +25,7 @@ https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge
 10. Run `webui-user.bat`
 
 ### Note
-The very first generation will take a while, and it will seem that Forge isn't doing anything. Zluda is creating a one-time database, which can take a few minutes. Be patient and your generation will eventually start. This only happens once and subsequent generations will be much quicker.
+The very first generation will take a while, and it will seem that Forge isn't doing anything. Zluda is creating a database, which can take a few minutes. Be patient and your generation will eventually start. This only happens once and subsequent generations will be much quicker.
 
 ## Troubleshooting
 
