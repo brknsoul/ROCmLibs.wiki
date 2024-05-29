@@ -36,7 +36,7 @@ We'll counter this by manually installing insightface, and then specific version
 
 Open command prompt in `stable-diffusion-webui-amdgpu-forge` folder.
 
-Run these command one after the other;
+Run these commands one after the other;
 ```
 venv\Scripts\activate
 pip install insightface
