@@ -27,20 +27,3 @@ https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge
 ### Note
 The very first generation will take a while, and it will seem that Forge isn't doing anything. Zluda is creating a database, which can take a few minutes. Be patient and your generation will eventually start. This only happens once and subsequent generations will be much quicker.
 
-## Troubleshooting
-
-#### ImportError: cannot import name 'Undefined' from 'pydantic.fields' (.\venv\lib\site-packages\pydantic\fields.py)
-
-This error is caused by insightface installing modules that are "too new".  
-We'll counter this by manually installing insightface, and then specific versions of these modules.  
-
-Open command prompt in `stable-diffusion-webui-amdgpu-forge` folder.
-
-Run these commands one after the other;
-```
-venv\Scripts\activate
-pip install insightface
-pip install albumentations==1.4.3
-pip install pydantic==1.10.15
-```
-Close command prompt and run webui-user.bat again.
