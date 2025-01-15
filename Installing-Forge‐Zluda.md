@@ -3,10 +3,11 @@ This guide assumes you have [git and python](https://github.com/vladmandic/autom
 
 _(Note: You may have to install [7-Zip](https://www.7-zip.org/) to unzip the .7z files.)_  
 
+For more info about Forge-Zluda, see the repo here: https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge  
+
 ## Installing lshqqytiger's AMD GPU Forge fork  
 
-https://github.com/lshqqytiger/stable-diffusion-webui-amdgpu-forge  
-  
+ 
 1. Install HIP SDK 5.7.1 from https://www.amd.com/en/developer/resources/rocm-hub/hip-sdk.html  
   ❗❗ _Do NOT install version 6.1.2._  
 2. Go to https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html and find your GPU model.  
