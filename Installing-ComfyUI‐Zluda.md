@@ -27,7 +27,7 @@ Grab the latest version of Visual C++ Runtime from https://aka.ms/vs/17/release/
 If you get the options to Repair or Uninstall, then you already have it installed and can click Close. Otherwise, install it.
 
 ### Install HIP SDK
-_If you've already installed HIP SDK before (such as from installing SD.Next or amdgpu forks of A1111 or Forge), you can skip this section and proceed to [Installing ComfyUI](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#installing-comfyui)_  
+_If you've already installed HIP SDK before (such as from installing SD.Next or amdgpu forks of A1111 or Forge), you can skip this section and proceed to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable)_  
 
 Install HIP SDK 5.7.1 from https://www.amd.com/en/developer/resources/rocm-hub/eula/licenses.html?filename=AMD-Software-PRO-Edition-23.Q4-Win10-Win11-For-HIP.exe    
 So long as your regular AMD GPU driver is up to date, you don't need to install the PRO driver HIP SDK suggests.
