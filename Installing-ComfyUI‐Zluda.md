@@ -27,7 +27,7 @@ Grab the latest version of Visual C++ Runtime from https://aka.ms/vs/17/release/
 If you get the options to Repair or Uninstall, then you already have it installed and can click Close. Otherwise, install it.
 
 ### Install HIP SDK
-_If you've already installed HIP SDK before (such as from installing SD.Next or amdgpu forks of A1111 or Forge), you can skip this section and proceed to [Add needed folder to PATH environment variable.](https://github.com/brknsoul/ROCmLibs/wiki/_new#add-needed-folder-to-path-environment-variable)_
+_If you've already installed HIP SDK before (such as from installing SD.Next or amdgpu forks of A1111 or Forge), you can skip this section and proceed to [Add needed folder to PATH environment variable.](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable)_
 
 Install HIP SDK 5.7.1 from https://www.amd.com/en/developer/resources/rocm-hub/eula/licenses.html?filename=AMD-Software-PRO-Edition-23.Q4-Win10-Win11-For-HIP.exe    
 So long as your regular AMD GPU driver is up to date, you don't need to install the PRO driver HIP SDK suggests.
@@ -36,7 +36,7 @@ _❗ Note: Please ensure you're installing version 5.7.1_
 
 ### Replace HIP SDK library files for unsupported GPU architectures.
 Go to https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html and find your GPU model.  
-If your GPU model has a ✅ in both columns then skip to [Installing ComfyUI](https://github.com/brknsoul/ROCmLibs/wiki/_new#installing-comfyui).    
+If your GPU model has a ✅ in both columns then skip to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable).    
 If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed, follow the instructions below;
 
 1. Open Windows Explorer and copy and paste `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` into the location bar.  
