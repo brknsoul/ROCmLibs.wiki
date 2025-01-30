@@ -15,7 +15,7 @@ In the bottom set of variables, find PATH, and click the bottom Edit button.
 
 In the new dialog box that opens, click "New" and type or paste the required path, hit [Enter], then click OK, and OK again in the previous box.
 
-![ComfyUI_temp_azyhd_00003_](https://github.com/user-attachments/assets/1e0546ff-1d97-4dd7-9193-fb16c166cf2b)
+![ComfyUI_temp_pszhd_00001_](https://github.com/user-attachments/assets/60b76c64-f4db-4df8-9680-1398917fd203)
 
 You're all done!
 
