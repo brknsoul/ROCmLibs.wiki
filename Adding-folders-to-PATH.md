@@ -15,7 +15,7 @@ In the bottom set of variables, find PATH, and click the bottom Edit button.
 
 In the new dialog box that opens, click "New" and type or paste the required path, hit [Enter], then click OK, and OK again in the previous box.
 
-![00001-20240227094226--](https://github.com/brknsoul/ROCmLibs/assets/1969381/8f634527-cd03-4311-9a40-49f02e467651)
+![ComfyUI_temp_azyhd_00003_](https://github.com/user-attachments/assets/1e0546ff-1d97-4dd7-9193-fb16c166cf2b)
 
 You're all done!
 
