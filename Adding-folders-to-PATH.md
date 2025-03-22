@@ -3,7 +3,9 @@
 #### Opening the Environment Variables dialog
 Click the Start button, type "env", click "Edit the system environment variables", then click the "Environment Variables" button at the bottom.  
 
-<br>
+
+![00006](https://github.com/user-attachments/assets/45aa8b52-15c3-4637-a532-8ddcabcbbea9)
+
 
 #### Editing the PATH Environment Variable.
 The Environment Variables dialog will pop open.  
