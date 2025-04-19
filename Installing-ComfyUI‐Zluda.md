@@ -1,6 +1,8 @@
 # Installing ComfyUI-Zluda
 _(Many thanks to **patientx** for their work!)_  
 
+ZLUDA is an *experimental* CUDA Wrapper for AMD GPUs in Windows.
+
 ### Warning
 
 ZLUDA does not fully support PyTorch in its official build, so ZLUDA support is tricky and unstable.
