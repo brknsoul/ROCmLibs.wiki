@@ -43,7 +43,7 @@ If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed,
 1. Open Windows Explorer and copy and paste `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` into the location bar.  
     _(Assuming you've installed the HIP SDK in the default location and Windows is located on C:)._
 2. Make a copy of the `library` folder, for backup purposes.  
-3. Download the library 7z file that matches your GPU's "gfx" number (a table can be found [here](https://github.com/brknsoul/ROCmLibs/wiki/List-of-GPUs-and-Archs)) from https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4  and unzip them in the original library folder, overwriting any files there.  
+3. Download the library 7z file that matches your GPU's "gfx" number (a table can be found [here](https://github.com/brknsoul/ROCmLibs/wiki/List-of-GPUs-and-Archs)) from https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4.  
     _(Note: You may have to install [7-Zip](https://www.7-zip.org/) to unzip the .7z files.)_  
 4. Open the zip file.
 5. Drag and drop the `library` folder from zip file into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` (The folder you opened in step 1).
