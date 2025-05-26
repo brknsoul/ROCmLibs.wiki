@@ -31,27 +31,22 @@ If you get the options to Repair or Uninstall, then you already have it installe
 ### Install HIP SDK
 _If you've already installed HIP SDK before (such as from installing SD.Next or amdgpu forks of A1111 or Forge), you can skip this section and proceed to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable)_  
 
-Install HIP SDK 5.7.1 from https://www.amd.com/en/developer/resources/rocm-hub/eula/licenses.html?filename=AMD-Software-PRO-Edition-23.Q4-Win10-Win11-For-HIP.exe    
+Install HIP SDK 6.4.2 from https://www.amd.com/en/developer/resources/rocm-hub/eula/licenses.html?filename=AMD-Software-PRO-Edition-24.Q4-Win10-Win11-For-HIP.exe  
 So long as your regular AMD GPU driver is up to date, you don't need to install the PRO driver HIP SDK suggests.
 
-_❗ Note: Please ensure you're installing version 5.7.1_
 
 ### Replace HIP SDK library files for unsupported GPU architectures.
 Go to https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html and find your GPU model.  
 If your GPU model has a ✅ in both columns then skip to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable).    
 If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed, follow the instructions below;
 
-1. Open Windows Explorer and copy and paste `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` into the location bar.  
+1. Open Windows Explorer and copy and paste `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` into the location bar.  
     _(Assuming you've installed the HIP SDK in the default location and Windows is located on C:)._
 2. Make a copy of the `library` folder, for backup purposes.  
-3. Download one of the following files, and unzip them in the original library folder, overwriting any files there.  
-_Note: Thanks to FremontDango, these alternate libraries for gfx1031 and gfx1032 GPUs are about 50% faster;_  
-    - If you have a 6700, 6700xt, or 6750xt (gfx1031) GPU, download [Optimised_ROCmLibs_gfx1031.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1031.7z?download=).  
-    - If you have a 6600, 6600xt, or 6650xt (gfx1032) GPU, download [Optimised_ROCmLibs_gfx1032.7z](https://github.com/brknsoul/ROCmLibs/raw/main/Optimised_ROCmLibs_gfx1032.7z?download=).  
-    - For all other unsupported GPUs, download [ROCmLibs.7z](https://github.com/brknsoul/ROCmLibs/raw/main/ROCmLibs.7z?download=).  
+3. Download the library 7z file that matches your GPU's "gfx" number (a table can be found [here](https://github.com/brknsoul/ROCmLibs/wiki/List-of-GPUs-and-Archs)) from https://github.com/likelovewant/ROCmLibs-for-gfx1103-AMD780M-APU/releases/tag/v0.6.2.4  and unzip them in the original library folder, overwriting any files there.  
     _(Note: You may have to install [7-Zip](https://www.7-zip.org/) to unzip the .7z files.)_  
 4. Open the zip file.
-5. Drag and drop the `library` folder from zip file into `C:\Program Files\AMD\ROCm\5.7\bin\rocblas` (The folder you opened in step 1).
+5. Drag and drop the `library` folder from zip file into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` (The folder you opened in step 1).
 6. Reboot PC
 
 _Note: Very old AMD GPUs (such as RX580 or RX480) may not function._
@@ -60,7 +55,7 @@ _Note: Very old AMD GPUs (such as RX580 or RX480) may not function._
 
 - Click the Start button, type "env", click "Edit the system environment variables", then click the "Environment Variables" button at the bottom.  
 - In the bottom set of variables, find PATH, and click the bottom Edit button.  
-- In the new dialog box that opens, click "New" and type or paste `C:\Program Files\AMD\ROCm\5.7\bin`, hit [Enter], then click OK, and OK again in the previous box.  
+- In the new dialog box that opens, click "New" and type or paste `C:\Program Files\AMD\ROCm\6.2\bin`, hit [Enter], then click OK, and OK again in the previous box.  
   _A visual guide can be found here: https://github.com/brknsoul/ROCmLibs/wiki/Adding-folders-to-PATH_
 
 ## Installing ComfyUI
