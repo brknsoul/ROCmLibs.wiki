@@ -37,7 +37,7 @@ So long as your regular AMD GPU driver is up to date, you don't need to install 
 
 ### Replace HIP SDK library files for unsupported GPU architectures.
 Go to https://rocm.docs.amd.com/projects/install-on-windows/en/develop/reference/system-requirements.html and find your GPU model.  
-If your GPU model has a ✅ in both columns then skip to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable).    
+If your GPU model has a ✅ in both columns, **or** if you have a 9000 series AMD GPU, then skip to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable).    
 If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed, follow the instructions below;
 
 1. Open Windows Explorer and copy and paste `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` into the location bar.  
