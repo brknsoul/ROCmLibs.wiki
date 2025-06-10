@@ -31,7 +31,7 @@ If you get the options to Repair or Uninstall, then you already have it installe
 ### Install HIP SDK
 _If you've already installed HIP SDK before (such as from installing SD.Next or amdgpu forks of A1111 or Forge), you can skip this section and proceed to [Add needed folder to PATH environment variable](https://github.com/brknsoul/ROCmLibs/wiki/Installing-ComfyUI%E2%80%90Zluda#add-needed-folder-to-path-environment-variable)_  
 
-Install HIP SDK 6.4.2 from https://www.amd.com/en/developer/resources/rocm-hub/eula/licenses.html?filename=AMD-Software-PRO-Edition-24.Q4-Win10-Win11-For-HIP.exe  
+Install HIP SDK 6.2.4 from https://www.amd.com/en/developer/resources/rocm-hub/eula/licenses.html?filename=AMD-Software-PRO-Edition-24.Q4-Win10-Win11-For-HIP.exe  
 So long as your regular AMD GPU driver is up to date, you don't need to install the PRO driver HIP SDK suggests.
 
 
