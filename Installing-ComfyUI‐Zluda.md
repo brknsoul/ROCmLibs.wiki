@@ -47,7 +47,8 @@ If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed,
     _(Note: You may have to install [7-Zip](https://www.7-zip.org/) to unzip the .7z files.)_  
 4. Open the zip file.
 5. Drag and drop the `library` folder from zip file into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` (The folder you opened in step 1).
-6. Reboot PC
+7. Find `amdhip64_6.dll` in `C:\Windows\System32` and copy it to `C:\Program Files\AMD\ROCm\6.2\bin` overwriting anything there.
+8. Reboot PC
 
 _Note: Very old AMD GPUs (such as RX580 or RX480) may not function._
 
