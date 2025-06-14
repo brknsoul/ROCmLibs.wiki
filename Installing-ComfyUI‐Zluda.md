@@ -73,7 +73,7 @@ In the Command Prompt window that appears, type or copy and paste one line at a 
 
 `git clone https://github.com/patientx/ComfyUI-Zluda`  
 `cd ComfyUI-Zluda`  
-`install.bat`  
+`install-n.bat`  
 
 This should automatically install ComfyUI, install ZLUDA, patch ComfyUI to use ZLUDA, then start ComfyUI.
 
