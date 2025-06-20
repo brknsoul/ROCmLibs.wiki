@@ -49,7 +49,7 @@ If your GPU model has an ❌ in the HIP SDK column, or if your GPU isn't listed,
 5. Drag and drop the `library` folder from zip file into `C:\Program Files\AMD\ROCm\6.2\bin\rocblas` (The folder you opened in step 1).
 6. In the zip file, there's .dll file there too, that goes into `C:\Program Files\AMD\ROCm\6.2\bin`.
 7. Find `amdhip64_6.dll` in `C:\Windows\System32` and copy it to `C:\Program Files\AMD\ROCm\6.2\bin` overwriting anything there.
-8. Download the HIP SDK Extension from https://github.com/lshqqytiger/ZLUDA/releases/ and unzip that into `C:\Program Files\AMD\ROCm\6.2`.
+8. Download the HIP SDK Extension from https://github.com/lshqqytiger/ZLUDA/releases/ and unzip that into `C:\Program Files\AMD\ROCm\6.2`, also overwriting anything there.
 9. Reboot PC
 
 _Note: Very old AMD GPUs (such as RX580 or RX480) may not function._
