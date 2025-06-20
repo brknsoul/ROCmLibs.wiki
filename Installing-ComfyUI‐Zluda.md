@@ -31,6 +31,7 @@ If you get the options to Repair or Uninstall, then you already have it installe
 ### Install Visual Studio
 Download and install Visual Studio from https://visualstudio.microsoft.com/.
 While installing, only "Desktop development with C++" is required.  
+
 ![image](https://github.com/user-attachments/assets/d0a7c11a-029b-472f-a62f-e7b789c73a1e)
 
 
