@@ -86,7 +86,7 @@ In the Command Prompt window that appears, type or copy and paste one line at a 
 
 This should automatically install ComfyUI, install ZLUDA, patch ComfyUI to use ZLUDA, then start ComfyUI.
 
-In future, to start ComfyUI, use `comfyui.bat`
+In future, to start ComfyUI, use `comfyui-n.bat`
 
 ### Note
 The very first generation will take a while, and repeatedly display `Compiling in progress. Please wait...` Zluda is creating a database, which can take several minutes. Be patient and your generation will eventually start. This only happens once and subsequent generations will be much quicker.
